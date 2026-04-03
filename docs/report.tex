@@ -1,0 +1,38 @@
+\documentclass[a4paper,12pt]{article}
+
+\usepackage[margin=2cm]{geometry}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,russian]{babel}
+
+\usepackage{amsmath, amssymb, amsthm, mathtools, multicol}
+\usepackage{graphicx}
+
+\theoremstyle{remark}
+\newenvironment{commentary}
+{\begin{quote}\itshape}
+{\end{quote}}
+
+\frenchspacing
+\pagestyle{plain}
+
+\usepackage[dvipsnames]{xcolor}
+\definecolor{phos}{RGB}{0,178,178}
+
+\title{ГБМ и доходность}
+\author{Черногорцев Михаил}
+\date{03.04.2026}
+
+\begin{document}
+\maketitle
+В этом проекте моделируется геометрическое Броуновское движение по формуле \[
+  S_{t+1} = S_t\cdot \exp\left((\mu - \frac{\sigma^2}{2} )\cdot \Delta t + \sigma\sqrt{ \Delta t}\cdot \mathcal{N} (0,1)\right)
+\] Где $ \mu $ -- дрифт, $\sigma$ -- волатильность, $ \mathcal{N} (0,1) $ -- нормальное распределение. Начальное состояние обозначаем $ S_0 $.
+
+Выборка представляет собой $ N $ экспериментов с начальным положением $ S_0 $, каждый эксперимент имеет длину $ T $.
+Сначала генерируется случайная составляющая в виде нормального распределение, а именно массив размера $ (N,T) $ через rng.normal(size=(N,T)). Подобная векторизация помогает избежать лишних циклов, после из этого получаем готовую выборку через broadcasting в numpy.
+\begin{figure}[h!]
+\includegraphics[width=\linewidth]{../images/plot.png}
+\caption{$N=100,\;T=1000,\;S_0=100,\;\mu=0.05,\;\sigma=0.5$}
+\end{figure}
+\end{document}
