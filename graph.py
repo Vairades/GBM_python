@@ -47,6 +47,6 @@ def plot_hist(ax,to_plot,n=30,title='Гистограмма доходности
     ax.legend()
     ax.set_title(title)
 def plot_gr(ax,to_plot,title=''):
-    """строит график huh"""
+    """строит временной ряд"""
     ax.plot(to_plot)
     ax.set_title(title)
