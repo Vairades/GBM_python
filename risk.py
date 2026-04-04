@@ -1,12 +1,13 @@
 # Вычисление и обработака доходности
 import numpy as np
-def profit(sample,depend=True):
+def returns(sample,depend=True):
     """считает абсолютный и относительный доход"""
-    d = sample.ndim
+    arr = np.array(sample)
+    d = arr.ndim
     if depend:
-        change = np.diff(sample,axis=d-1) / sample[...,:-1]
+        change = np.diff(arr,axis=d-1) / arr[...,:-1]
     else:
-        change = np.diff(sample,axis=d-1)
+        change = np.diff(arr,axis=d-1)
     return change
 def val_risk(sample):
     n5 = np.percentile(sample,5)
