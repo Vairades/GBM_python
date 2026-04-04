@@ -1,5 +1,5 @@
 import numpy as np
-rng = np.random.default_rng()
+rng = np.random.default_rng(1358)
 
 def gen_data(N,T,S0=100,mu=0.05,sigma=0.5,dt=1):
     """генерирует N траекторий длинны T"""
