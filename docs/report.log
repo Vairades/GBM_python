@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.2.11)  3 APR 2026 21:50
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.2.11)  5 APR 2026 00:29
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -657,39 +657,54 @@ LaTeX Font Info:    Trying to load font information for U+msb on input line 27.
 (E:\ForLaTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-<../images/plot.png, id=1, 1048.6377pt x 491.9178pt>
+LaTeX Font Info:    Trying to load font information for T2A+cmtt on input line 
+48.
+
+(E:\ForLaTeX\tex/latex/cyrillic\t2acmtt.fd
+File: t2acmtt.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
+) [1
+
+{C:/Users/Михаил/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+<../images/plot.png, id=17, 829.6596pt x 269.5671pt>
 File: ../images/plot.png Graphic file (type png)
 <use ../images/plot.png>
-Package pdftex.def Info: ../images/plot.png  used on input line 35.
-(pdftex.def)             Requested size: 483.69687pt x 226.90042pt.
- [1
-
-{C:/Users/Михаил/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <../im
-ages/plot.png>] (report.aux)
+Package pdftex.def Info: ../images/plot.png  used on input line 59.
+(pdftex.def)             Requested size: 483.69687pt x 157.15933pt.
+<../images/compare.png, id=19, 824.6007pt x 492.1587pt>
+File: ../images/compare.png Graphic file (type png)
+<use ../images/compare.png>
+Package pdftex.def Info: ../images/compare.png  used on input line 75.
+(pdftex.def)             Requested size: 483.69687pt x 288.68893pt.
+ [2 <../images/plot.png> <../images/compare.png>] [3] (report.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 6658 strings out of 467870
- 101552 string characters out of 5434207
- 529206 words of memory out of 5000000
- 35452 multiletter control sequences out of 15000+600000
- 637381 words of font info for 72 fonts, out of 8000000 for 9000
+ 6701 strings out of 467870
+ 102681 string characters out of 5434207
+ 530206 words of memory out of 5000000
+ 35487 multiletter control sequences out of 15000+600000
+ 640472 words of font info for 77 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 57i,7n,84p,467b,248s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 57i,6n,84p,315b,250s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Михаил\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600
-\larm1200.pk> <C:\Users\Михаил\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh
--t2a/dpi600\larm1440.pk> <C:\Users\Михаил\AppData\Local\MiKTeX\fonts/pk/l
-jfour/lh/lh-t2a/dpi600\larm2074.pk><E:/ForLaTeX/fonts/type1/public/amsfonts/cm/
-cmex10.pfb><E:/ForLaTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><E:/ForLaTeX/
-fonts/type1/public/amsfonts/cm/cmmi8.pfb><E:/ForLaTeX/fonts/type1/public/amsfon
-ts/cm/cmr12.pfb><E:/ForLaTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><E:/ForLaT
-eX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on report.pdf (1 page, 602540 bytes).
+\labx1200.pk> <C:\Users\Михаил\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh
+-t2a/dpi600\latt1200.pk> <C:\Users\Михаил\AppData\Local\MiKTeX\fonts/pk/l
+jfour/jknappen/ec/dpi600\tcrm1200.pk> <C:\Users\Михаил\AppData\Local\MiKT
+eX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1200.pk> <C:\Users\Михаил\AppData
+\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx1728.pk> <C:\Users\Миха�
+�л\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1440.pk> <C:\User
+s\Михаил\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm2074.p
+k><E:/ForLaTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><E:/ForLaTeX/fonts/typ
+e1/public/amsfonts/cm/cmmi12.pfb><E:/ForLaTeX/fonts/type1/public/amsfonts/cm/cm
+mi8.pfb><E:/ForLaTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><E:/ForLaTeX/font
+s/type1/public/amsfonts/cm/cmr8.pfb><E:/ForLaTeX/fonts/type1/public/amsfonts/cm
+/cmsy10.pfb>
+Output written on report.pdf (3 pages, 709864 bytes).
 PDF statistics:
- 148 PDF objects out of 1000 (max. 8388607)
+ 260 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 6 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 11 words of extra memory for PDF output out of 10000 (max. 10000000)
 
