@@ -1,5 +1,6 @@
 import matplotlib.pyplot as plt
 import numpy as np
+import risk
 # plt.style.use("dark_background")
 # plt.rcParams.update({
 #     # фон
@@ -38,8 +39,7 @@ def plot_gr(ax,to_plot,n=5):
     ax.set_title('5 траекторий')
 def plot_hist(ax,to_plot,n=30,title='Гистограмма доходности'):
     """строит гистограмму на n колонок"""
-    n5 = np.percentile(to_plot,5)
-    n1 = np.percentile(to_plot,1)
+    n1,n5 = risk.val_risk(to_plot)
     data = to_plot.flatten()
     ax.hist(data, bins=n)
     ax.axvline(n1,color=colors["purple"],label=f'VaR 99 = {abs(n1):.3f}',linestyle="--")
